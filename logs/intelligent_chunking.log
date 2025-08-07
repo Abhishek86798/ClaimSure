@@ -1,0 +1,88 @@
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=800, overlap=100
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: complex_policy.txt
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:324 - Document length: 942 characters
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:328 - Found 8 semantic chunks
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:332 - After merging: 2 chunks
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:380 - Chunk complex_policy.txt_0_20250808_004258: type=list, size=450, confidence=1.00, entities=7
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:380 - Chunk complex_policy.txt_1_20250808_004258: type=list, size=415, confidence=1.00, entities=2
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.006s
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: claim_report.txt
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:324 - Document length: 829 characters
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:328 - Found 6 semantic chunks
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:332 - After merging: 2 chunks
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:380 - Chunk claim_report.txt_0_20250808_004258: type=table, size=576, confidence=1.00, entities=0
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:380 - Chunk claim_report.txt_1_20250808_004258: type=list, size=201, confidence=1.00, entities=0
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.003s
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'table': 1, 'list': 1}
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: claim_form.txt
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:324 - Document length: 487 characters
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:328 - Found 5 semantic chunks
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:332 - After merging: 2 chunks
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:380 - Chunk claim_form.txt_0_20250808_004258: type=list, size=410, confidence=1.00, entities=0
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:380 - Chunk claim_form.txt_1_20250808_004258: type=paragraph, size=33, confidence=0.73, entities=0
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.002s
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 1, 'paragraph': 1}
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=1000, overlap=200
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: complex_policy.txt
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.001s
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:export_chunks_to_json:489 - Chunks exported to: debug_chunks_complex_policy.json
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: claim_report.txt
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.001s
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'table': 1, 'list': 1}
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:export_chunks_to_json:489 - Chunks exported to: debug_chunks_claim_report.json
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: claim_form.txt
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 1 chunks in 0.001s
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 1}
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:export_chunks_to_json:489 - Chunks exported to: debug_chunks_claim_form.json
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=1000, overlap=200
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: debug_test.txt
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:324 - Document length: 942 characters
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:328 - Found 8 semantic chunks
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:332 - After merging: 2 chunks
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:380 - Chunk debug_test.txt_0_20250808_004258: type=list, size=571, confidence=1.00, entities=7
+2025-08-08 00:42:58 | DEBUG    | intelligent_chunking:chunk_document:380 - Chunk debug_test.txt_1_20250808_004258: type=list, size=294, confidence=1.00, entities=2
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.002s
+2025-08-08 00:42:58 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}
+2025-08-08 00:44:41 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=800, overlap=100
+2025-08-08 00:44:41 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: test_policy.txt
+2025-08-08 00:44:41 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.002s
+2025-08-08 00:44:41 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}
+2025-08-08 00:44:41 | INFO     | intelligent_chunking:export_chunks_to_json:489 - Chunks exported to: test_chunks.json
+2025-08-08 00:44:41 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=1000, overlap=200
+2025-08-08 00:44:41 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: test_table.txt
+2025-08-08 00:44:41 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 1 chunks in 0.001s
+2025-08-08 00:44:41 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'table': 1}
+2025-08-08 00:55:57 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=1000, overlap=200
+2025-08-08 00:55:57 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: integration_test.txt
+2025-08-08 00:55:57 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 1 chunks in 0.002s
+2025-08-08 00:55:57 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 1}
+2025-08-08 01:13:31 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=1000, overlap=200
+2025-08-08 01:13:31 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: policy_document.txt
+2025-08-08 01:13:31 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.003s
+2025-08-08 01:13:31 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}
+2025-08-08 01:13:31 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: claim_guide.txt
+2025-08-08 01:13:31 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.002s
+2025-08-08 01:13:31 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}
+2025-08-08 01:14:54 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=1000, overlap=200
+2025-08-08 01:14:54 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: policy_document.txt
+2025-08-08 01:14:54 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.002s
+2025-08-08 01:14:54 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}
+2025-08-08 01:14:54 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: claim_guide.txt
+2025-08-08 01:14:54 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.000s
+2025-08-08 01:14:54 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}
+2025-08-08 01:36:47 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=1000, overlap=200
+2025-08-08 01:36:47 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: comprehensive_policy.txt
+2025-08-08 01:36:47 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.002s
+2025-08-08 01:36:47 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 1, 'clause': 1}
+2025-08-08 01:36:47 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: claim_guide.txt
+2025-08-08 01:36:47 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.001s
+2025-08-08 01:36:47 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}
+2025-08-08 01:38:09 | INFO     | intelligent_chunking:__init__:106 - IntelligentChunker initialized with chunk_size=1000, overlap=200
+2025-08-08 01:38:09 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: comprehensive_policy.txt
+2025-08-08 01:38:09 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.003s
+2025-08-08 01:38:09 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 1, 'clause': 1}
+2025-08-08 01:38:09 | INFO     | intelligent_chunking:chunk_document:323 - Starting intelligent chunking for document: claim_guide.txt
+2025-08-08 01:38:09 | INFO     | intelligent_chunking:chunk_document:419 - Chunking completed: 2 chunks in 0.001s
+2025-08-08 01:38:09 | INFO     | intelligent_chunking:chunk_document:420 - Chunk types: {'list': 2}

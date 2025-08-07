@@ -1,0 +1,62 @@
+{
+  "query": "What documents do I need for a theft claim?",
+  "final_decision": "pending",
+  "processing_metadata": {
+    "processing_time": 0.001504,
+    "confidence_score": 0.5,
+    "debug_info": {
+      "query_length": 43,
+      "entities_count": 8,
+      "clauses_processed": 5,
+      "decision_steps_count": 4,
+      "coverage_clauses": 4,
+      "exclusion_clauses": 0,
+      "limit_clauses": 0
+    }
+  },
+  "decision_steps": [
+    {
+      "step_name": "Coverage Check",
+      "status": "approved",
+      "reasoning": "Damage type 'theft' is covered",
+      "conditions_met": true,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": {
+        "clause_id": "clause_1",
+        "clause_type": "coverage",
+        "text": "3. Exclusions:\n           - Cosmetic damage and wear and tear\n           - Damage from earthquakes and nuclear events\n           - Damage from intentional acts\n           - Damage from war or terrorism\n\n4. Claim Process:\n           - Submit claim within 30 days of incident\n           - Required documents: Photos, police report (for theft), repair estimates\n           - Processing time: 7-15 working days\n           - Maximum payout: ₹5,00,000 per claim\n\n5. Document Requirements:\n           - Completed claim form\n           - Photos of damage\n           - Repair estimates from licensed contractors\n           - Police report (for theft/vandalism)\n           - Proof of ownership for stolen items"
+      }
+    },
+    {
+      "step_name": "Exclusion Check",
+      "status": "approved",
+      "reasoning": "No exclusion clauses found",
+      "conditions_met": true,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": null
+    },
+    {
+      "step_name": "Amount Limit Check",
+      "status": "pending",
+      "reasoning": "No amount specified in query",
+      "conditions_met": null,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": null
+    },
+    {
+      "step_name": "Time Limit Check",
+      "status": "pending",
+      "reasoning": "No time limits found in clauses",
+      "conditions_met": null,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": null
+    }
+  ],
+  "approved_amount": null,
+  "denied_reasons": [],
+  "required_documents": []
+}

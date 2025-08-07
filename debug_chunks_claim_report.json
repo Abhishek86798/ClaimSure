@@ -1,0 +1,92 @@
+{
+  "document_name": "claim_report.txt",
+  "chunking_metadata": {
+    "total_chunks": 2,
+    "processing_time": 0.000525,
+    "chunk_types": {
+      "table": 1,
+      "list": 1
+    },
+    "debug_info": {
+      "original_text_length": 829,
+      "semantic_chunks_count": 6,
+      "final_chunks_count": 2,
+      "chunk_size_stats": {
+        "min": 201,
+        "max": 576,
+        "avg": 388.5
+      },
+      "confidence_stats": {
+        "min": 1.0,
+        "max": 1.0,
+        "avg": 1.0
+      },
+      "entity_extraction_stats": {
+        "total_entities": 0,
+        "chunks_with_entities": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "chunk_id": "claim_report.txt_0_20250808_004258",
+      "chunk_index": 0,
+      "chunk_type": "table",
+      "text": "INSURANCE CLAIM EVALUATION REPORT\n\nClaim Reference: CLM-2024-789\n    Evaluation Date: March 20, 2024\n    Policy Number: POL-2024-001\n\nCOVERAGE ANALYSIS:\n\n| Treatment Type | Covered Amount | Actual Cost | Approved Amount |\n    |---------------|----------------|-------------|-----------------|\n    | Room Charges  | ₹5,000/day     | ₹6,000/day  | ₹5,000/day      |\n    | Surgery       | ₹2,00,000      | ₹1,80,000   | ₹1,80,000       |\n    | Medicines     | ₹50,000        | ₹45,000     | ₹45,000         |\n    | Lab Tests     | ₹25,000        | ₹30,000     | ₹25,000         |",
+      "start_position": 0,
+      "end_position": 593,
+      "confidence_score": 1.0,
+      "extracted_entities": {
+        "policy_numbers": [
+          "POL-2024-001"
+        ],
+        "amounts": [
+          "₹5,000",
+          "₹6,000",
+          "₹5,000",
+          "₹2,00,000",
+          "₹1,80,000",
+          "₹1,80,000",
+          "₹50,000",
+          "₹45,000",
+          "₹45,000",
+          "₹25,000",
+          "₹30,000",
+          "₹25,000"
+        ],
+        "dates": [],
+        "insurance_terms": [],
+        "coverage_types": [
+          "surgery",
+          "room",
+          "medicine",
+          "lab"
+        ]
+      },
+      "processing_time": 0.000124
+    },
+    {
+      "chunk_id": "claim_report.txt_1_20250808_004258",
+      "chunk_index": 1,
+      "chunk_type": "list",
+      "text": "DECISION SUMMARY:\n    - Total Claim Amount: ₹2,61,000\n    - Approved Amount: ₹2,55,000\n    - Rejected Amount: ₹6,000 (Room charges excess)\n\nAPPROVAL STATUS: APPROVED\n    Processing Time: 5 working days",
+      "start_position": 595,
+      "end_position": 809,
+      "confidence_score": 1.0,
+      "extracted_entities": {
+        "policy_numbers": [],
+        "amounts": [
+          "₹2,61,000",
+          "₹2,55,000",
+          "₹6,000"
+        ],
+        "dates": [],
+        "insurance_terms": [],
+        "coverage_types": [
+          "room"
+        ]
+      },
+      "processing_time": 5e-05
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+2025-08-08 00:15:34.719 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: sample_documents/sample_policy.txt
+2025-08-08 00:15:34.733 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed sample_documents/sample_policy.txt
+2025-08-08 00:15:34.733 | INFO     | document_ingestion_simple:process_document:289 - Extracted 774 characters
+2025-08-08 00:15:34.733 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.01s
+2025-08-08 00:20:17.137 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: test_documents/policy_document.txt
+2025-08-08 00:20:17.141 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed test_documents/policy_document.txt
+2025-08-08 00:20:17.141 | INFO     | document_ingestion_simple:process_document:289 - Extracted 774 characters
+2025-08-08 00:20:17.142 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.00s
+2025-08-08 00:20:17.144 | INFO     | document_ingestion_simple:process_directory:313 - Found 3 supported files in test_documents
+2025-08-08 00:20:17.301 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: test_documents\claim_form.txt
+2025-08-08 00:20:17.303 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed test_documents\claim_form.txt
+2025-08-08 00:20:17.304 | INFO     | document_ingestion_simple:process_document:289 - Extracted 387 characters
+2025-08-08 00:20:17.304 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.00s
+2025-08-08 00:20:17.304 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: test_documents\complex_report.txt
+2025-08-08 00:20:17.318 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed test_documents\complex_report.txt
+2025-08-08 00:20:17.318 | INFO     | document_ingestion_simple:process_document:289 - Extracted 578 characters
+2025-08-08 00:20:17.318 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.01s
+2025-08-08 00:20:17.319 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: test_documents\policy_document.txt
+2025-08-08 00:20:17.319 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed test_documents\policy_document.txt
+2025-08-08 00:20:17.319 | INFO     | document_ingestion_simple:process_document:289 - Extracted 774 characters
+2025-08-08 00:20:17.319 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.00s
+2025-08-08 00:20:17.324 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: test_documents/complex_report.txt
+2025-08-08 00:20:17.324 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: test_documents/complex_report.txt
+2025-08-08 00:20:17.325 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed test_documents/complex_report.txt
+2025-08-08 00:20:17.325 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed test_documents/complex_report.txt
+2025-08-08 00:20:17.325 | INFO     | document_ingestion_simple:process_document:289 - Extracted 578 characters
+2025-08-08 00:20:17.325 | INFO     | document_ingestion_simple:process_document:289 - Extracted 578 characters
+2025-08-08 00:20:17.326 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.00s
+2025-08-08 00:20:17.326 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.00s
+2025-08-08 00:22:00.519 | INFO     | document_ingestion_simple:process_directory:313 - Found 3 supported files in test_documents
+2025-08-08 00:22:00.530 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: test_documents\claim_form.txt
+2025-08-08 00:22:00.531 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed test_documents\claim_form.txt
+2025-08-08 00:22:00.531 | INFO     | document_ingestion_simple:process_document:289 - Extracted 387 characters
+2025-08-08 00:22:00.531 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.00s
+2025-08-08 00:22:00.532 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: test_documents\complex_report.txt
+2025-08-08 00:22:00.533 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed test_documents\complex_report.txt
+2025-08-08 00:22:00.533 | INFO     | document_ingestion_simple:process_document:289 - Extracted 578 characters
+2025-08-08 00:22:00.533 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.00s
+2025-08-08 00:22:00.533 | INFO     | document_ingestion_simple:extract_text_file:196 - Processing text file: test_documents\policy_document.txt
+2025-08-08 00:22:00.533 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed test_documents\policy_document.txt
+2025-08-08 00:22:00.533 | INFO     | document_ingestion_simple:process_document:289 - Extracted 774 characters
+2025-08-08 00:22:00.534 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.00s
+2025-08-08 00:36:23.436 | INFO     | document_ingestion_simple:extract_pdf_text:73 - Processing PDF: C:\Users\abhik\AppData\Local\Temp\tmposmkik7z_Resume.pdf
+2025-08-08 00:36:23.436 | INFO     | document_ingestion_simple:extract_pdf_text:73 - Processing PDF: C:\Users\abhik\AppData\Local\Temp\tmposmkik7z_Resume.pdf
+2025-08-08 00:36:23.436 | INFO     | document_ingestion_simple:extract_pdf_text:73 - Processing PDF: C:\Users\abhik\AppData\Local\Temp\tmposmkik7z_Resume.pdf
+2025-08-08 00:36:23.642 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed C:\Users\abhik\AppData\Local\Temp\tmposmkik7z_Resume.pdf
+2025-08-08 00:36:23.642 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed C:\Users\abhik\AppData\Local\Temp\tmposmkik7z_Resume.pdf
+2025-08-08 00:36:23.642 | INFO     | document_ingestion_simple:process_document:288 - Successfully processed C:\Users\abhik\AppData\Local\Temp\tmposmkik7z_Resume.pdf
+2025-08-08 00:36:23.642 | INFO     | document_ingestion_simple:process_document:289 - Extracted 1453 characters
+2025-08-08 00:36:23.642 | INFO     | document_ingestion_simple:process_document:289 - Extracted 1453 characters
+2025-08-08 00:36:23.642 | INFO     | document_ingestion_simple:process_document:289 - Extracted 1453 characters
+2025-08-08 00:36:23.643 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.21s
+2025-08-08 00:36:23.643 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.21s
+2025-08-08 00:36:23.643 | INFO     | document_ingestion_simple:process_document:290 - Processing time: 0.21s

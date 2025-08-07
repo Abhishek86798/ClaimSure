@@ -1,0 +1,86 @@
+{
+  "query": "Will flood damage to my basement be covered under this policy?",
+  "query_entities": {
+    "query_type": "coverage",
+    "insurance_terms": [
+      "policy",
+      "damage"
+    ],
+    "damage_types": [
+      "flood damage"
+    ],
+    "locations": [
+      "basement"
+    ],
+    "amounts": [],
+    "time_periods": [],
+    "policy_numbers": [],
+    "confidence_score": 0.8
+  },
+  "processing_metadata": {
+    "total_clauses": 5,
+    "processing_time": 0.037184,
+    "search_time": 0.02086,
+    "rerank_time": 0.011356,
+    "debug_info": {
+      "query_length": 62,
+      "query_entities_count": 4,
+      "search_results_count": 5,
+      "reranking_used": true,
+      "embedding_model": "all-MiniLM-L6-v2",
+      "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+    }
+  },
+  "retrieved_clauses": [
+    {
+      "chunk_id": "policy_document.txt_0_20250808_011454",
+      "document_name": "policy_document.txt",
+      "chunk_type": "list",
+      "text": "INSURANCE POLICY DOCUMENT\n\nPolicy Number: POL-2024-001\n        Policy Type: Home Insurance\n        Coverage Period: January 1, 2024 - December 31, 2024\n\nCOVERAGE DETAILS:\n\n1. Property Damage Coverage:\n           - Fire damage: Up to ₹5,00,000\n           - Water damage: Up to ₹2,00,000 (excluding flood)\n           - Storm damage: Up to ₹3,00,000\n           - Theft: Up to ₹1,50,000\n\n2. Flood Coverage:\n           - Basement flooding: Up to ₹1,00,000\n           - Ground floor flooding: Up to ₹2,50,000\n           - Excludes damage from sewer backup",
+      "similarity_score": 0.44458824396133423,
+      "rerank_score": 2.8183650970458984,
+      "relevance_reason": "Contains 'damage'; Contains 'policy'; Matches damage type: 'flood'; Matches location: 'basement'",
+      "extracted_entities": null
+    },
+    {
+      "chunk_id": "claim_guide.txt_1_20250808_011454",
+      "document_name": "claim_guide.txt",
+      "chunk_type": "list",
+      "text": "Claim Amounts:\n        - Minor damage: Up to ₹50,000\n        - Moderate damage: Up to ₹2,00,000\n        - Major damage: Up to ₹5,00,000\n        - Catastrophic damage: Up to ₹10,00,000",
+      "similarity_score": 0.21283534169197083,
+      "rerank_score": -10.676746368408203,
+      "relevance_reason": "Contains 'damage'",
+      "extracted_entities": null
+    },
+    {
+      "chunk_id": "claim_guide.txt_1_20250808_011454",
+      "document_name": "claim_guide.txt",
+      "chunk_type": "list",
+      "text": "Claim Amounts:\n        - Minor damage: Up to ₹50,000\n        - Moderate damage: Up to ₹2,00,000\n        - Major damage: Up to ₹5,00,000\n        - Catastrophic damage: Up to ₹10,00,000",
+      "similarity_score": -3.4028234663852886e+38,
+      "rerank_score": -10.676746368408203,
+      "relevance_reason": "Contains 'damage'",
+      "extracted_entities": null
+    },
+    {
+      "chunk_id": "policy_document.txt_1_20250808_011454",
+      "document_name": "policy_document.txt",
+      "chunk_type": "list",
+      "text": "3. Exclusions:\n           - Cosmetic damage\n           - Wear and tear\n           - Damage from earthquakes\n           - Damage from nuclear events\n\nCLAIM PROCESSING:\n        - Submit claim within 30 days of incident\n        - Required documents: Photos, police report (for theft), repair estimates\n        - Processing time: 7-15 working days\n        - Maximum payout: ₹5,00,000 per claim",
+      "similarity_score": 0.23026469349861145,
+      "rerank_score": -11.010650634765625,
+      "relevance_reason": "Contains 'damage'",
+      "extracted_entities": null
+    },
+    {
+      "chunk_id": "claim_guide.txt_0_20250808_011454",
+      "document_name": "claim_guide.txt",
+      "chunk_type": "list",
+      "text": "CLAIM PROCESSING GUIDE\n\nHow to File a Claim:\n        1. Contact insurance company within 24 hours\n        2. Document damage with photos and videos\n        3. Get repair estimates from licensed contractors\n        4. Submit claim form with supporting documents\n        5. Wait for adjuster inspection\n        6. Receive claim decision within 15 days\n\nRequired Documents:\n        - Completed claim form\n        - Photos of damage\n        - Repair estimates\n        - Police report (for theft/vandalism)\n        - Proof of ownership for stolen items",
+      "similarity_score": 0.18114200234413147,
+      "rerank_score": -11.279897689819336,
+      "relevance_reason": "Contains 'damage'",
+      "extracted_entities": null
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+2025-08-08 01:36:47 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:36:47 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:36:47 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹50,000 for fire damage to my kitchen?...'
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:443 - Processing query: 'Can I claim ₹50,000 for fire damage to my kitchen?...'
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:447 - Query type: general, entities: 2 insurance terms
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.057s
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹50,000 for fire damage to my kitchen?...'
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:506 - Tagged 5 clauses
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:572 - Decision processing completed: denied in 0.001s
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:export_decision_results_to_json:695 - Decision results exported to: debug_chunks/decision_result_1.json
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:443 - Processing query: 'Is earthquake damage covered under this policy?...'
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:447 - Query type: coverage, entities: 2 insurance terms
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.020s
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Is earthquake damage covered under this policy?...'
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:506 - Tagged 5 clauses
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:572 - Decision processing completed: denied in 0.000s
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:export_decision_results_to_json:695 - Decision results exported to: debug_chunks/decision_result_2.json
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:443 - Processing query: 'What documents do I need for a theft claim?...'
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:447 - Query type: general, entities: 1 insurance terms
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.022s
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'What documents do I need for a theft claim?...'
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:506 - Tagged 5 clauses
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:572 - Decision processing completed: pending in 0.000s
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:export_decision_results_to_json:695 - Decision results exported to: debug_chunks/decision_result_3.json
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:443 - Processing query: 'Can I claim ₹10,00,000 for water damage?...'
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:447 - Query type: general, entities: 2 insurance terms
+2025-08-08 01:37:00 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.021s
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹10,00,000 for water damage?...'
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:506 - Tagged 5 clauses
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:572 - Decision processing completed: denied in 0.001s
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:export_decision_results_to_json:695 - Decision results exported to: debug_chunks/decision_result_4.json
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹50,000 for fire damage?...'
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:37:00 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹3,00,000 for fire damage to my baseme...'
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹50,000 for fire damage to my kitchen?...'
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:512 - Tagged 4 clauses
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: pending in 0.002s
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹10,00,000 for fire damage?...'
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:512 - Tagged 4 clauses
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: pending in 0.001s
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Is earthquake damage covered?...'
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:512 - Tagged 4 clauses
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: denied in 0.002s
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'What documents do I need for theft claim?...'
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:512 - Tagged 4 clauses
+2025-08-08 01:38:09 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: denied in 0.001s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:443 - Processing query: 'Can I claim ₹50,000 for fire damage to my kitchen?...'
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:447 - Query type: general, entities: 2 insurance terms
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.114s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹50,000 for fire damage to my kitchen?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 5 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: denied in 0.001s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:export_decision_results_to_json:701 - Decision results exported to: debug_chunks/decision_result_1.json
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:443 - Processing query: 'Is earthquake damage covered under this policy?...'
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:447 - Query type: coverage, entities: 2 insurance terms
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.031s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Is earthquake damage covered under this policy?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 5 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: denied in 0.001s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:export_decision_results_to_json:701 - Decision results exported to: debug_chunks/decision_result_2.json
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:443 - Processing query: 'What documents do I need for a theft claim?...'
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:447 - Query type: general, entities: 1 insurance terms
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.062s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'What documents do I need for a theft claim?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 5 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: pending in 0.002s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:export_decision_results_to_json:701 - Decision results exported to: debug_chunks/decision_result_3.json
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:443 - Processing query: 'Can I claim ₹10,00,000 for water damage?...'
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:447 - Query type: general, entities: 2 insurance terms
+2025-08-08 01:38:24 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.034s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹10,00,000 for water damage?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 5 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: denied in 0.001s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:export_decision_results_to_json:701 - Decision results exported to: debug_chunks/decision_result_4.json
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹50,000 for fire damage?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 3 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: pending in 0.001s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Is earthquake damage covered?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 3 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: pending in 0.001s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'What documents do I need for theft claim?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 3 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: pending in 0.001s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹10,00,000 for water damage?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 3 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: pending in 0.001s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:__init__:143 - DecisionLogicEngine initialized
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim ₹3,00,000 for fire damage to my baseme...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 3 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: pending in 0.001s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:export_decision_results_to_json:701 - Decision results exported to: debug_chunks/advanced_scenario_1.json
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Is cosmetic damage from fire covered?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 3 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: denied in 0.002s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:export_decision_results_to_json:701 - Decision results exported to: debug_chunks/advanced_scenario_2.json
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:498 - Processing decision for query: 'Can I claim for damage that happened 45 days ago?...'
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:512 - Tagged 3 clauses
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:process_decision:578 - Decision processing completed: pending in 0.002s
+2025-08-08 01:38:24 | DEBUG | core.decision_logic:export_decision_results_to_json:701 - Decision results exported to: debug_chunks/advanced_scenario_3.json

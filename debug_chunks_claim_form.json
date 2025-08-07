@@ -1,0 +1,56 @@
+{
+  "document_name": "claim_form.txt",
+  "chunking_metadata": {
+    "total_chunks": 1,
+    "processing_time": 0.001313,
+    "chunk_types": {
+      "list": 1
+    },
+    "debug_info": {
+      "original_text_length": 487,
+      "semantic_chunks_count": 5,
+      "final_chunks_count": 1,
+      "chunk_size_stats": {
+        "min": 445,
+        "max": 445,
+        "avg": 445.0
+      },
+      "confidence_stats": {
+        "min": 1.0,
+        "max": 1.0,
+        "avg": 1.0
+      },
+      "entity_extraction_stats": {
+        "total_entities": 0,
+        "chunks_with_entities": 0
+      }
+    }
+  },
+  "chunks": [
+    {
+      "chunk_id": "claim_form.txt_0_20250808_004258",
+      "chunk_index": 0,
+      "chunk_type": "list",
+      "text": "MEDICAL CLAIM FORM\n\nPatient Information:\n    Name: John Doe\n    Age: 46\n    Gender: Male\n    Policy Number: POL-2024-001\n\nTreatment Details:\n    Procedure: Knee Surgery\n    Hospital: City Hospital, Pune\n    Admission Date: March 15, 2024\n    Discharge Date: March 18, 2024\n    Total Bill Amount: ₹1,50,000\n\nSupporting Documents:\n    - Hospital bills\n    - Discharge summary\n    - Prescription\n    - Lab reports\n\nClaim Amount Requested: ₹1,50,000",
+      "start_position": 0,
+      "end_position": 471,
+      "confidence_score": 1.0,
+      "extracted_entities": {
+        "policy_numbers": [
+          "POL-2024-001"
+        ],
+        "amounts": [
+          "₹1,50,000",
+          "₹1,50,000"
+        ],
+        "dates": [],
+        "insurance_terms": [],
+        "coverage_types": [
+          "surgery",
+          "lab"
+        ]
+      },
+      "processing_time": 0.00026
+    }
+  ]
+}

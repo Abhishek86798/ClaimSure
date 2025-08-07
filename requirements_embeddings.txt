@@ -1,0 +1,11 @@
+# Vector Embedding Dependencies
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+numpy==1.24.3
+
+# Core dependencies (already installed)
+python-docx==1.1.0
+pdfplumber==0.10.3
+streamlit==1.28.1
+loguru==0.7.2
+tqdm==4.66.1 

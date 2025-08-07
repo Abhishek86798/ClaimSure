@@ -1,0 +1,23 @@
+
+    INSURANCE CLAIM EVALUATION REPORT
+    
+    Claim Reference: CLM-2024-789
+    Evaluation Date: March 20, 2024
+    
+    COVERAGE ANALYSIS:
+    
+    | Treatment Type | Covered Amount | Actual Cost | Approved Amount |
+    |---------------|----------------|-------------|-----------------|
+    | Room Charges  | ₹5,000/day     | ₹6,000/day  | ₹5,000/day      |
+    | Surgery       | ₹2,00,000      | ₹1,80,000   | ₹1,80,000       |
+    | Medicines     | ₹50,000        | ₹45,000     | ₹45,000         |
+    | Lab Tests     | ₹25,000        | ₹30,000     | ₹25,000         |
+    
+    DECISION SUMMARY:
+    - Total Claim Amount: ₹2,61,000
+    - Approved Amount: ₹2,55,000
+    - Rejected Amount: ₹6,000 (Room charges excess)
+    
+    APPROVAL STATUS: APPROVED
+    Processing Time: 5 working days
+    

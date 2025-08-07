@@ -1,0 +1,88 @@
+2025-08-08 01:13:01 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:07 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:13:07 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:13:23 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:13:23 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:23 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:27 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:13:27 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:13:31 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:13:31 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:34 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:37 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:13:37 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:13:40 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:13:40 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:40 | DEBUG | query_processing:process_query:443 - Processing query: 'Will flood damage to my basement be covered under ...'
+2025-08-08 01:13:40 | DEBUG | query_processing:process_query:447 - Query type: coverage, entities: 2 insurance terms
+2025-08-08 01:13:40 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:44 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:13:44 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:13:47 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:13:47 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:47 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:50 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:13:50 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:13:53 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:13:53 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:53 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:13:57 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:13:57 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:13:59 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:13:59 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:14:40 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:14:45 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:14:45 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:14:47 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:14:47 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:14:47 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:14:51 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:14:51 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:14:54 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:14:54 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:14:58 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:15:01 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:15:01 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:15:04 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:15:04 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:443 - Processing query: 'Will flood damage to my basement be covered under ...'
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:447 - Query type: coverage, entities: 2 insurance terms
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.037s
+2025-08-08 01:15:04 | DEBUG | query_processing:export_query_results_to_json:581 - Query results exported to: test_query_results_1.json
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:443 - Processing query: 'What is the claim process for fire damage?...'
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:447 - Query type: claim, entities: 2 insurance terms
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.016s
+2025-08-08 01:15:04 | DEBUG | query_processing:export_query_results_to_json:581 - Query results exported to: test_query_results_2.json
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:443 - Processing query: 'How much coverage do I have for theft?...'
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:447 - Query type: coverage, entities: 1 insurance terms
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.017s
+2025-08-08 01:15:04 | DEBUG | query_processing:export_query_results_to_json:581 - Query results exported to: test_query_results_3.json
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:443 - Processing query: 'What is excluded from my policy?...'
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:447 - Query type: exclusion, entities: 1 insurance terms
+2025-08-08 01:15:04 | DEBUG | query_processing:process_query:505 - Query processing completed: 5 clauses in 0.018s
+2025-08-08 01:15:04 | DEBUG | query_processing:export_query_results_to_json:581 - Query results exported to: test_query_results_4.json
+2025-08-08 01:15:04 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:15:08 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:15:08 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:15:11 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:15:11 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:15:11 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:15:15 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:15:15 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:15:17 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:15:17 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:15:17 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:15:21 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:15:21 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:15:23 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:15:23 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:36:54 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:36:57 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:36:57 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:37:00 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:37:00 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2
+2025-08-08 01:38:17 | DEBUG | query_processing:_initialize_embedding_model:206 - Loading embedding model: all-MiniLM-L6-v2
+2025-08-08 01:38:21 | DEBUG | query_processing:_initialize_embedding_model:213 - Embedding model loaded successfully. Dimension: 384
+2025-08-08 01:38:21 | DEBUG | query_processing:_initialize_rerank_model:227 - Loading rerank model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-08-08 01:38:24 | DEBUG | query_processing:_initialize_rerank_model:234 - Rerank model loaded successfully. Test score: -2.610
+2025-08-08 01:38:24 | DEBUG | query_processing:__init__:163 - QueryProcessor initialized with embedding model: all-MiniLM-L6-v2

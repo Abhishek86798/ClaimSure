@@ -1,0 +1,32 @@
+
+        INSURANCE POLICY DOCUMENT
+        
+        Policy Number: POL-2024-001
+        Policy Type: Home Insurance
+        Coverage Period: January 1, 2024 - December 31, 2024
+        
+        COVERAGE DETAILS:
+        
+        1. Property Damage Coverage:
+           - Fire damage: Up to ₹5,00,000
+           - Water damage: Up to ₹2,00,000 (excluding flood)
+           - Storm damage: Up to ₹3,00,000
+           - Theft: Up to ₹1,50,000
+        
+        2. Flood Coverage:
+           - Basement flooding: Up to ₹1,00,000
+           - Ground floor flooding: Up to ₹2,50,000
+           - Excludes damage from sewer backup
+        
+        3. Exclusions:
+           - Cosmetic damage
+           - Wear and tear
+           - Damage from earthquakes
+           - Damage from nuclear events
+        
+        CLAIM PROCESSING:
+        - Submit claim within 30 days of incident
+        - Required documents: Photos, police report (for theft), repair estimates
+        - Processing time: 7-15 working days
+        - Maximum payout: ₹5,00,000 per claim
+        

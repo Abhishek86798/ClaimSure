@@ -1,0 +1,60 @@
+{
+  "query": "Can I claim ₹50,000 for fire damage to my kitchen?",
+  "final_decision": "denied",
+  "processing_metadata": {
+    "processing_time": 0.001343,
+    "confidence_score": 0.5,
+    "debug_info": {
+      "query_length": 50,
+      "entities_count": 8,
+      "clauses_processed": 5,
+      "decision_steps_count": 4,
+      "coverage_clauses": 4,
+      "exclusion_clauses": 0,
+      "limit_clauses": 0
+    }
+  },
+  "decision_steps": [
+    {
+      "step_name": "Coverage Check",
+      "status": "denied",
+      "reasoning": "Damage types ['fire damage'] not found in coverage clauses",
+      "conditions_met": false,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": null
+    },
+    {
+      "step_name": "Exclusion Check",
+      "status": "approved",
+      "reasoning": "No exclusion clauses found",
+      "conditions_met": true,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": null
+    },
+    {
+      "step_name": "Amount Limit Check",
+      "status": "pending",
+      "reasoning": "No amount limits found in clauses",
+      "conditions_met": null,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": null
+    },
+    {
+      "step_name": "Time Limit Check",
+      "status": "pending",
+      "reasoning": "No time limits found in clauses",
+      "conditions_met": null,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": null
+    }
+  ],
+  "approved_amount": "₹50",
+  "denied_reasons": [
+    "Coverage Check: Damage types ['fire damage'] not found in coverage clauses"
+  ],
+  "required_documents": []
+}

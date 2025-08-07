@@ -1,0 +1,123 @@
+2025-08-08 00:55:25 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_1_20250808_005543: dimension=384, quality=1.000, text_length=83
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_2_20250808_005543: dimension=384, quality=1.000, text_length=143
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_3_20250808_005543: dimension=384, quality=1.000, text_length=115
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_4_20250808_005543: dimension=384, quality=1.000, text_length=141
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.040s
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:export_embeddings_to_json:507 - Embeddings exported to: test_embeddings.json
+2025-08-08 00:55:43 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_1_20250808_005548: dimension=384, quality=1.000, text_length=83
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_2_20250808_005548: dimension=384, quality=1.000, text_length=143
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_3_20250808_005548: dimension=384, quality=1.000, text_length=115
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_4_20250808_005548: dimension=384, quality=1.000, text_length=141
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.008s
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:export_embeddings_to_json:507 - Embeddings exported to: test_embeddings.json
+2025-08-08 00:55:48 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'hospitalization coverage...'
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:search_similar:428 - Search completed: 2 results in 0.027s
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'policy number...'
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:search_similar:428 - Search completed: 2 results in 0.007s
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'exclusions...'
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:search_similar:428 - Search completed: 2 results in 0.007s
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'claim processing...'
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:search_similar:428 - Search completed: 2 results in 0.008s
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:save_faiss_index:517 - FAISS index saved to: test_faiss_index.faiss
+2025-08-08 00:55:52 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:55:56 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:55:56 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:55:56 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 5 chunks
+2025-08-08 00:55:57 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 00:55:57 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_quality_test_0_20250808_005557: dimension=384, quality=1.000, text_length=74
+2025-08-08 00:55:57 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_quality_test_1_20250808_005557: dimension=384, quality=0.500, text_length=0
+2025-08-08 00:55:57 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_quality_test_2_20250808_005557: dimension=384, quality=0.700, text_length=19
+2025-08-08 00:55:57 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_quality_test_3_20250808_005557: dimension=384, quality=0.500, text_length=6
+2025-08-08 00:55:57 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_quality_test_4_20250808_005557: dimension=384, quality=1.000, text_length=145
+2025-08-08 00:55:57 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 5 embeddings in 0.009s
+2025-08-08 00:55:57 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 1 chunks
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_integration_test.txt_0_20250808_005557_20250808_005600: dimension=384, quality=1.000, text_length=635
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 1 embeddings in 0.008s
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:build_faiss_index:352 - Building FAISS index for 1 embeddings
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 1
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'hospitalization coverage...'
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:search_similar:428 - Search completed: 3 results in 0.007s
+2025-08-08 00:56:00 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_1_20250808_005606: dimension=384, quality=1.000, text_length=83
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_2_20250808_005606: dimension=384, quality=1.000, text_length=143
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_3_20250808_005606: dimension=384, quality=1.000, text_length=115
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_4_20250808_005606: dimension=384, quality=1.000, text_length=141
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.009s
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_1_20250808_005606: dimension=384, quality=1.000, text_length=83
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_2_20250808_005606: dimension=384, quality=1.000, text_length=143
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_3_20250808_005606: dimension=384, quality=1.000, text_length=115
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_chunk_4_20250808_005606: dimension=384, quality=1.000, text_length=141
+2025-08-08 00:56:06 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.008s
+2025-08-08 01:13:31 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_policy_document.txt_0_20250808_011331_20250808_011334: dimension=384, quality=1.000, text_length=549
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_policy_document.txt_1_20250808_011331_20250808_011334: dimension=384, quality=1.000, text_length=389
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_claim_guide.txt_0_20250808_011331_20250808_011334: dimension=384, quality=1.000, text_length=547
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_claim_guide.txt_1_20250808_011331_20250808_011334: dimension=384, quality=1.000, text_length=183
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.037s
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 01:13:34 | DEBUG | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4
+2025-08-08 01:14:54 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_policy_document.txt_0_20250808_011454_20250808_011458: dimension=384, quality=1.000, text_length=549
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_policy_document.txt_1_20250808_011454_20250808_011458: dimension=384, quality=1.000, text_length=389
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_claim_guide.txt_0_20250808_011454_20250808_011458: dimension=384, quality=1.000, text_length=547
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_claim_guide.txt_1_20250808_011454_20250808_011458: dimension=384, quality=1.000, text_length=183
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.034s
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 01:14:58 | DEBUG | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4
+2025-08-08 01:36:47 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_comprehensive_policy.txt_0_20250808_013647_20250808_013654: dimension=384, quality=1.000, text_length=609
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_comprehensive_policy.txt_1_20250808_013647_20250808_013654: dimension=384, quality=1.000, text_length=700
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_claim_guide.txt_0_20250808_013647_20250808_013654: dimension=384, quality=1.000, text_length=547
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_claim_guide.txt_1_20250808_013647_20250808_013654: dimension=384, quality=1.000, text_length=323
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.037s
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 01:36:54 | DEBUG | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4
+2025-08-08 01:38:09 | DEBUG | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:generate_embeddings:229 - Model: all-MiniLM-L6-v2, Dimension: 384
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_comprehensive_policy.txt_0_20250808_013809_20250808_013817: dimension=384, quality=1.000, text_length=609
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_comprehensive_policy.txt_1_20250808_013809_20250808_013817: dimension=384, quality=1.000, text_length=700
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_claim_guide.txt_0_20250808_013809_20250808_013817: dimension=384, quality=1.000, text_length=547
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:generate_embeddings:285 - Embedding emb_claim_guide.txt_1_20250808_013809_20250808_013817: dimension=384, quality=1.000, text_length=323
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.064s
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 01:38:17 | DEBUG | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4

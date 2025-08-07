@@ -1,0 +1,71 @@
+{
+  "query": "Is cosmetic damage from fire covered?",
+  "final_decision": "denied",
+  "processing_metadata": {
+    "processing_time": 0.001879,
+    "confidence_score": 0.5,
+    "debug_info": {
+      "query_length": 37,
+      "entities_count": 1,
+      "clauses_processed": 3,
+      "decision_steps_count": 4,
+      "coverage_clauses": 1,
+      "exclusion_clauses": 1,
+      "limit_clauses": 0
+    }
+  },
+  "decision_steps": [
+    {
+      "step_name": "Coverage Check",
+      "status": "approved",
+      "reasoning": "Damage type 'fire' is covered",
+      "conditions_met": true,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": {
+        "clause_id": "clause_0",
+        "clause_type": "coverage",
+        "text": "Fire damage coverage: Up to ₹5,00,000 per claim"
+      }
+    },
+    {
+      "step_name": "Exclusion Check",
+      "status": "denied",
+      "reasoning": "Damage type 'cosmetic' is excluded",
+      "conditions_met": false,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": {
+        "clause_id": "clause_1",
+        "clause_type": "exclusion",
+        "text": "Cosmetic damage is excluded from coverage"
+      }
+    },
+    {
+      "step_name": "Amount Limit Check",
+      "status": "pending",
+      "reasoning": "No amount specified in query",
+      "conditions_met": null,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": null
+    },
+    {
+      "step_name": "Time Limit Check",
+      "status": "pending",
+      "reasoning": "No time limits found in clauses",
+      "conditions_met": null,
+      "amount_check": null,
+      "time_check": null,
+      "relevant_clause": null
+    }
+  ],
+  "approved_amount": null,
+  "denied_reasons": [
+    "Exclusion Check: Damage type 'cosmetic' is excluded"
+  ],
+  "required_documents": [
+    "Estimates",
+    "Photos"
+  ]
+}

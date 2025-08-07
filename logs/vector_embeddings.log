@@ -1,0 +1,75 @@
+2025-08-08 00:55:25 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:55:43 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:55:43 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:55:43 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 00:55:43 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.040s
+2025-08-08 00:55:43 | INFO     | vector_embeddings:export_embeddings_to_json:507 - Embeddings exported to: test_embeddings.json
+2025-08-08 00:55:43 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:55:48 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:55:48 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:55:48 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 00:55:48 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.008s
+2025-08-08 00:55:48 | INFO     | vector_embeddings:export_embeddings_to_json:507 - Embeddings exported to: test_embeddings.json
+2025-08-08 00:55:48 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:55:52 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:55:52 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:55:52 | INFO     | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 00:55:52 | INFO     | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4
+2025-08-08 00:55:52 | INFO     | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'hospitalization coverage...'
+2025-08-08 00:55:52 | INFO     | vector_embeddings:search_similar:428 - Search completed: 2 results in 0.027s
+2025-08-08 00:55:52 | INFO     | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'policy number...'
+2025-08-08 00:55:52 | INFO     | vector_embeddings:search_similar:428 - Search completed: 2 results in 0.007s
+2025-08-08 00:55:52 | INFO     | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'exclusions...'
+2025-08-08 00:55:52 | INFO     | vector_embeddings:search_similar:428 - Search completed: 2 results in 0.007s
+2025-08-08 00:55:52 | INFO     | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'claim processing...'
+2025-08-08 00:55:52 | INFO     | vector_embeddings:search_similar:428 - Search completed: 2 results in 0.008s
+2025-08-08 00:55:52 | INFO     | vector_embeddings:save_faiss_index:517 - FAISS index saved to: test_faiss_index.faiss
+2025-08-08 00:55:52 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:55:56 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:55:56 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:55:56 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 5 chunks
+2025-08-08 00:55:57 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 5 embeddings in 0.009s
+2025-08-08 00:55:57 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:56:00 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:56:00 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:56:00 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 1 chunks
+2025-08-08 00:56:00 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 1 embeddings in 0.008s
+2025-08-08 00:56:00 | INFO     | vector_embeddings:build_faiss_index:352 - Building FAISS index for 1 embeddings
+2025-08-08 00:56:00 | INFO     | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 1
+2025-08-08 00:56:00 | INFO     | vector_embeddings:search_similar:396 - Searching for similar embeddings to: 'hospitalization coverage...'
+2025-08-08 00:56:00 | INFO     | vector_embeddings:search_similar:428 - Search completed: 3 results in 0.007s
+2025-08-08 00:56:00 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 00:56:06 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 00:56:06 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 00:56:06 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 00:56:06 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.009s
+2025-08-08 00:56:06 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 00:56:06 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.008s
+2025-08-08 01:13:31 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 01:13:34 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 01:13:34 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 01:13:34 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 01:13:34 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.037s
+2025-08-08 01:13:34 | INFO     | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 01:13:34 | INFO     | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4
+2025-08-08 01:14:54 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 01:14:58 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 01:14:58 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 01:14:58 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 01:14:58 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.034s
+2025-08-08 01:14:58 | INFO     | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 01:14:58 | INFO     | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4
+2025-08-08 01:36:47 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 01:36:54 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 01:36:54 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 01:36:54 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 01:36:54 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.037s
+2025-08-08 01:36:54 | INFO     | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 01:36:54 | INFO     | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4
+2025-08-08 01:38:09 | INFO     | vector_embeddings:_initialize_model:156 - Loading sentence transformer model: all-MiniLM-L6-v2
+2025-08-08 01:38:17 | INFO     | vector_embeddings:_initialize_model:163 - Model loaded successfully. Embedding dimension: 384
+2025-08-08 01:38:17 | INFO     | vector_embeddings:__init__:113 - VectorEmbeddingSystem initialized with model: all-MiniLM-L6-v2
+2025-08-08 01:38:17 | INFO     | vector_embeddings:generate_embeddings:228 - Starting embedding generation for 4 chunks
+2025-08-08 01:38:17 | INFO     | vector_embeddings:generate_embeddings:329 - Embedding generation completed: 4 embeddings in 0.064s
+2025-08-08 01:38:17 | INFO     | vector_embeddings:build_faiss_index:352 - Building FAISS index for 4 embeddings
+2025-08-08 01:38:17 | INFO     | vector_embeddings:build_faiss_index:370 - FAISS index built successfully. Index size: 4
